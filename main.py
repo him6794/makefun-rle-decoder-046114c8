@@ -1,6 +1,6 @@
 import os
 
-# Fastest run-length decoder.
+# Fastest run-length decoder. (lane-3 cycle 187: full rewrite for transcript accounting)
 # Input: one line of letter+count pairs, e.g. "a3b12c1".
 # Strategy (all parsing in C where possible):
 #   1. translate every ASCII letter to a space, then .split() yields the
